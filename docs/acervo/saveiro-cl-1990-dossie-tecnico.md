@@ -2,12 +2,12 @@
 ## Volkswagen Saveiro CL — ano-modelo 1990
 
 **Código editorial:** GM84-SAV-1990-DOS-001  
-**Status:** pesquisa preliminar; especificação individual do veículo ainda não confirmada.  
+**Status:** configuração informada pelo proprietário; validação documental de fábrica e código gravado do motor ainda pendentes.  
 **Identidade:** GM84 / Garage Medina — Biblioteca Técnica.
 
 ## 1. Objetivo
 
-Reunir fontes para identificar corretamente a configuração de uma Saveiro CL 1990 e orientar a busca por manual do proprietário, catálogo de peças, documentação de motor, diagramas elétricos e cores/acabamentos.
+Reunir fontes para documentar a Saveiro CL 1990 da Garage Medina, informada pelo proprietário como gasolina, motor 1.6 CHT, e orientar a busca por manual do proprietário, catálogo de peças, documentação de motor, diagramas elétricos e cores/acabamentos.
 
 ## 2. Achado crítico: não presumir que toda Saveiro 1990 CL seja AP
 
@@ -18,7 +18,7 @@ As bases consultadas apresentam diferentes motorizações/aplicações na faixa 
 - A Motorservice lista Saveiro S 1.6 AP 1600, código técnico BW, 1985–1990, etanol; e Saveiro CL/GL/Sunset 1.6 AP 1600, código UC, 1993–1996, gasolina. Outra consulta da mesma base identifica CL 1.6 AP 1600 código UN em 1986–1988 gasolina e código UP em 1993–1996 etanol.
 - Uma ficha técnica secundária atribui à Saveiro CL 1990 1.6 gasolina/álcool motor AP-1600, mas é fonte secundária e não resolve as diferenças de versão/código.
 
-**Conclusão:** ainda não é tecnicamente seguro afirmar o código do motor, combustível ou arquitetura elétrica de uma Saveiro CL específica de 1990 sem conferir etiqueta de identificação, número/código gravado no motor, documento do veículo e características físicas.
+**Configuração informada pelo proprietário:** Saveiro CL 1990, gasolina, motor 1.6 CHT. Essa informação passa a ser a referência de trabalho para o dossiê do exemplar Garage Medina. Para fechar a identificação técnica e selecionar documentação específica, ainda precisamos conferir código gravado no motor, documento/ano-modelo, etiqueta de identificação e características físicas. As aplicações dos catálogos de fornecedores são referências cruzadas, não prova isolada da configuração original de fábrica.
 
 ## 3. Fontes técnicas consultadas
 
@@ -58,8 +58,9 @@ Preencher antes de selecionar manual e diagrama específicos:
 - Ano de fabricação:
 - Ano-modelo:
 - Versão declarada no documento:
-- Combustível:
-- Cilindrada:
+- Combustível: **Gasolina (informado pelo proprietário)**
+- Cilindrada: **1.6 (informado pelo proprietário)**
+- Família/tipo de motor: **CHT (informado pelo proprietário)**
 - Código gravado do motor:
 - Tipo de carburador/injeção:
 - Código da transmissão:
@@ -82,4 +83,4 @@ Preencher antes de selecionar manual e diagrama específicos:
 - Localizar manual do proprietário com edição que cubra ano-modelo 1990.
 - Obter sumário/amostra do catálogo de peças Saveiro 1982–1997 para verificar o recorte de 1990.
 - Localizar diagrama elétrico com identificação de ano, motor e sistema.
-- Confirmar configuração do exemplar da Garage Medina antes de fechar a ficha técnica.
+- Fotografar/registrar o código gravado no motor e a etiqueta de identificação para validar a variante CHT e selecionar a documentação elétrica/mecânica correta.
