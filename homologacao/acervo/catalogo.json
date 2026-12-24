@@ -264,6 +264,120 @@
       "availability": "download gratuito anunciado por documento",
       "rights_status": "origem_e_licenca_nao_comprovadas",
       "publication_status": "link_only"
+    },
+    {
+      "id": "L03-01",
+      "name": "Manual proprietário Gol quadrado, Voyage, Parati e Saveiro",
+      "url": "https://onlycars.com.br/2012/03/manual-proprietario-vw-gol-quadrado-g1.html",
+      "direct_file": "https://onlycars.com.br/wp-content/uploads/2025/03/Manual-proprietario-Linha-VW-Quadrado-Gol-CL-GL-gls-Voyage-Parati-Saveiro.pdf",
+      "vehicle": [
+        "Gol BX/G1",
+        "Voyage G1",
+        "Parati G1",
+        "Saveiro G1"
+      ],
+      "content": [
+        "manual do proprietário",
+        "manutenção",
+        "fusíveis",
+        "motores AE/AP"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-02",
+      "name": "Esquema elétrico Gol quadrado — OnlyCars",
+      "url": "https://onlycars.com.br/2025/06/esquema-eletrico-gol-quadrado-pdf.html",
+      "direct_file": "https://onlycars.com.br/wp-content/uploads/2025/07/esquema-diagrama-montagem-da-parte-eletrica-do-gol-quadrado.pdf",
+      "vehicle": [
+        "Gol BX/G1"
+      ],
+      "content": [
+        "diagrama elétrico",
+        "identificação de fios",
+        "fusíveis e conexões"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "autoria_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-03",
+      "name": "HP do Passat — manuais do proprietário",
+      "url": "https://www.hpdopassat.com.br/manuais/",
+      "vehicle": [
+        "Passat"
+      ],
+      "content": [
+        "manuais do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "licenca_de_redistribuicao_nao_identificada",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-04",
+      "name": "Volkswagen Brasil — biblioteca oficial",
+      "url": "https://www.vw.com.br/pt/servicos-e-acessorios/servicos-e-produtos/manuais-e-garantia/manuais.html",
+      "vehicle": [
+        "Fusca 2013–2016",
+        "Gol 2015–2023",
+        "Voyage 2015–2023",
+        "outros modelos recentes"
+      ],
+      "content": [
+        "manuais do proprietário",
+        "suplementos",
+        "dados de alinhamento"
+      ],
+      "availability": "download oficial gratuito",
+      "rights_status": "fonte_primaria_montadora; manter_link_oficial",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-05",
+      "name": "Web Automotivo — documentação Volkswagen",
+      "url": "https://www.webautomotivo.com.br/category/manual-de-servico/volkswagen/",
+      "vehicle": [
+        "Gol",
+        "Parati",
+        "Saveiro",
+        "Kombi",
+        "Santana",
+        "Quantum",
+        "outros"
+      ],
+      "content": [
+        "manuais de serviço",
+        "diagramas elétricos"
+      ],
+      "availability": "conteúdo exclusivo para assinantes",
+      "rights_status": "acesso_pago",
+      "publication_status": "excluded_free"
+    },
+    {
+      "id": "L03-06",
+      "name": "Oficina Conectada — Volkswagen",
+      "url": "https://assinatura.oficinaconectada.com.br/v/VW-Volkswagen/Gol/",
+      "vehicle": [
+        "Gol",
+        "Kombi",
+        "Parati",
+        "Passat",
+        "Quantum",
+        "Santana",
+        "Saveiro",
+        "Voyage"
+      ],
+      "content": [
+        "informações técnicas",
+        "diagramas e diagnóstico"
+      ],
+      "availability": "conta grátis/test-drive anunciado; acesso permanente não confirmado",
+      "rights_status": "termos_de_acesso_a_validar",
+      "publication_status": "pending_access"
     }
   ]
 }
