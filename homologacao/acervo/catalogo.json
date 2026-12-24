@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0",
+  "library": "Biblioteca Técnica GM84",
+  "updated_at": "2026-12-24",
+  "storage_root": "arquivos/",
+  "vehicles": [
+    {
+      "id": "gol",
+      "name": "Volkswagen Gol",
+      "priority": 1,
+      "generations": [
+        "BX",
+        "G1"
+      ],
+      "years": "1980–1996"
+    },
+    {
+      "id": "voyage",
+      "name": "Volkswagen Voyage",
+      "priority": 2,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1995"
+    },
+    {
+      "id": "parati",
+      "name": "Volkswagen Parati",
+      "priority": 3,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1995"
+    },
+    {
+      "id": "saveiro",
+      "name": "Volkswagen Saveiro",
+      "priority": 4,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1997"
+    },
+    {
+      "id": "santana",
+      "name": "Volkswagen Santana / Quantum",
+      "priority": 5,
+      "generations": [
+        "G1",
+        "G2"
+      ],
+      "years": "1984–2006"
+    },
+    {
+      "id": "kombi",
+      "name": "Volkswagen Kombi",
+      "priority": 6,
+      "generations": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "years": "a catalogar por geração"
+    }
+  ],
+  "categories": [
+    {
+      "id": "proprietario",
+      "code": "DOC-01",
+      "name": "Manuais do proprietário",
+      "description": "Operação, instrumentos, recomendações e manutenção periódica."
+    },
+    {
+      "id": "oficina",
+      "code": "DOC-02",
+      "name": "Manuais de oficina",
+      "description": "Diagnóstico, desmontagem, montagem, torque e regulagens."
+    },
+    {
+      "id": "eletrica",
+      "code": "DOC-03",
+      "name": "Diagramas elétricos",
+      "description": "Esquemas por ano, versão, motorização e equipamentos."
+    },
+    {
+      "id": "pecas",
+      "code": "DOC-04",
+      "name": "Catálogos de peças",
+      "description": "Códigos, vistas explodidas e aplicações por chassi/versão."
+    },
+    {
+      "id": "motores",
+      "code": "DOC-05",
+      "name": "Motores e alimentação",
+      "description": "AP, CHT, boxer e demais famílias, com códigos e sistemas."
+    },
+    {
+      "id": "suspensao-freios",
+      "code": "DOC-06",
+      "name": "Suspensão e freios",
+      "description": "Componentes, especificações, manutenção e procedimentos."
+    },
+    {
+      "id": "carroceria",
+      "code": "DOC-07",
+      "name": "Carroceria e acabamento",
+      "description": "Estrutura, medidas, montagem, tapeçaria e acabamentos."
+    },
+    {
+      "id": "cores",
+      "code": "DOC-08",
+      "name": "Cores e códigos de pintura",
+      "description": "Códigos, nomes, anos, aplicações e evidências."
+    },
+    {
+      "id": "boletins",
+      "code": "DOC-09",
+      "name": "Boletins técnicos",
+      "description": "Atualizações e comunicados técnicos com origem identificada."
+    },
+    {
+      "id": "gm84",
+      "code": "DOC-10",
+      "name": "Guias técnicos GM84",
+      "description": "Conteúdo original produzido e revisado pela Garage Medina."
+    }
+  ],
+  "documents": [],
+  "statuses": [
+    "publicado",
+    "em_validacao",
+    "aguardando_autorizacao",
+    "em_pesquisa"
+  ],
+  "research_sources": [
+    {
+      "id": "L02-01",
+      "name": "VW SP2 Club — arquivo técnico",
+      "url": "https://vwsp2club.com.br/downloads/",
+      "vehicle": [
+        "SP1",
+        "SP2",
+        "Brasília"
+      ],
+      "content": [
+        "manual do proprietário",
+        "catálogo de peças",
+        "diagrama elétrico",
+        "especificações técnicas",
+        "carburadores"
+      ],
+      "availability": "gratuito no portal",
+      "rights_status": "aguardando_autorizacao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-09",
+      "name": "TheSamba — diagramas Type 1",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt1.php",
+      "vehicle": [
+        "Fusca"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-10",
+      "name": "TheSamba — diagramas Type 2",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt2.php",
+      "vehicle": [
+        "Kombi"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-11",
+      "name": "TheSamba — diagramas Type 3",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt3.php",
+      "vehicle": [
+        "Type 3"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-13",
+      "name": "Coffee Motors — manual Gol BX 1982",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-bx-1982/",
+      "vehicle": [
+        "Gol BX 1982"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-14",
+      "name": "Coffee Motors — manual Gol BX 1985",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-bx-1985/",
+      "vehicle": [
+        "Gol BX 1985"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-15",
+      "name": "Coffee Motors — manual Gol GT 1986",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-gt-1986/",
+      "vehicle": [
+        "Gol GT 1986"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-17",
+      "name": "Coffee Motors — manual Gol 1993",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-1993/",
+      "vehicle": [
+        "Gol 1993"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-18",
+      "name": "Coffee Motors — índice Volkswagen",
+      "url": "https://coffeemotors.com.br/category/manuais/manuais-do-proprietario/manuais-volkswagen/",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "manuais do proprietário"
+      ],
+      "availability": "download gratuito anunciado por documento",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-01",
+      "name": "Manual proprietário Gol quadrado, Voyage, Parati e Saveiro",
+      "url": "https://onlycars.com.br/2012/03/manual-proprietario-vw-gol-quadrado-g1.html",
+      "direct_file": "https://onlycars.com.br/wp-content/uploads/2025/03/Manual-proprietario-Linha-VW-Quadrado-Gol-CL-GL-gls-Voyage-Parati-Saveiro.pdf",
+      "vehicle": [
+        "Gol BX/G1",
+        "Voyage G1",
+        "Parati G1",
+        "Saveiro G1"
+      ],
+      "content": [
+        "manual do proprietário",
+        "manutenção",
+        "fusíveis",
+        "motores AE/AP"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-02",
+      "name": "Esquema elétrico Gol quadrado — OnlyCars",
+      "url": "https://onlycars.com.br/2025/06/esquema-eletrico-gol-quadrado-pdf.html",
+      "direct_file": "https://onlycars.com.br/wp-content/uploads/2025/07/esquema-diagrama-montagem-da-parte-eletrica-do-gol-quadrado.pdf",
+      "vehicle": [
+        "Gol BX/G1"
+      ],
+      "content": [
+        "diagrama elétrico",
+        "identificação de fios",
+        "fusíveis e conexões"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "autoria_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-03",
+      "name": "HP do Passat — manuais do proprietário",
+      "url": "https://www.hpdopassat.com.br/manuais/",
+      "vehicle": [
+        "Passat"
+      ],
+      "content": [
+        "manuais do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "licenca_de_redistribuicao_nao_identificada",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-04",
+      "name": "Volkswagen Brasil — biblioteca oficial",
+      "url": "https://www.vw.com.br/pt/servicos-e-acessorios/servicos-e-produtos/manuais-e-garantia/manuais.html",
+      "vehicle": [
+        "Fusca 2013–2016",
+        "Gol 2015–2023",
+        "Voyage 2015–2023",
+        "outros modelos recentes"
+      ],
+      "content": [
+        "manuais do proprietário",
+        "suplementos",
+        "dados de alinhamento"
+      ],
+      "availability": "download oficial gratuito",
+      "rights_status": "fonte_primaria_montadora; manter_link_oficial",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L03-05",
+      "name": "Web Automotivo — documentação Volkswagen",
+      "url": "https://www.webautomotivo.com.br/category/manual-de-servico/volkswagen/",
+      "vehicle": [
+        "Gol",
+        "Parati",
+        "Saveiro",
+        "Kombi",
+        "Santana",
+        "Quantum",
+        "outros"
+      ],
+      "content": [
+        "manuais de serviço",
+        "diagramas elétricos"
+      ],
+      "availability": "conteúdo exclusivo para assinantes",
+      "rights_status": "acesso_pago",
+      "publication_status": "excluded_free"
+    },
+    {
+      "id": "L03-06",
+      "name": "Oficina Conectada — Volkswagen",
+      "url": "https://assinatura.oficinaconectada.com.br/v/VW-Volkswagen/Gol/",
+      "vehicle": [
+        "Gol",
+        "Kombi",
+        "Parati",
+        "Passat",
+        "Quantum",
+        "Santana",
+        "Saveiro",
+        "Voyage"
+      ],
+      "content": [
+        "informações técnicas",
+        "diagramas e diagnóstico"
+      ],
+      "availability": "conta grátis/test-drive anunciado; acesso permanente não confirmado",
+      "rights_status": "termos_de_acesso_a_validar",
+      "publication_status": "pending_access"
+    },
+    {
+      "id": "L04-01",
+      "name": "VolksPage — Manual técnico motor AP2000 EA-827",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/03/manual_ap2000.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro",
+        "Santana"
+      ],
+      "content": [
+        "manutenção motor AP 2.0"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos; site_com_direitos_reservados",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-02",
+      "name": "VolksPage — Manual técnico motor AP1800 EA-827",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/03/manual_ap1800.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro",
+        "Santana"
+      ],
+      "content": [
+        "manutenção motor AP 1.8"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-03",
+      "name": "VolksPage — Manual manutenção CHT/AE",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/manual_cht.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro"
+      ],
+      "content": [
+        "manutenção motor CHT/AE"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "material_colaborativo; licença_nao_identificada",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-04",
+      "name": "VolksPage — Tabela carburação Brosol",
+      "url": "https://www.volkspage.net/technik/brosol/index.html",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "parâmetros de carburadores Brosol"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-05",
+      "name": "VolksPage — Tabela carburação Weber",
+      "url": "https://www.volkspage.net/technik/weber/index.html",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "parâmetros de carburadores Weber"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-06",
+      "name": "VolksPage — Transmissões VW do Brasil",
+      "url": "https://www.volkspage.net/technik/fichas/index.htm",
+      "vehicle": [
+        "Gol G1",
+        "Parati G1",
+        "Saveiro G1",
+        "Voyage"
+      ],
+      "content": [
+        "relações de transmissão",
+        "códigos de câmbio"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "fonte_secundária; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-07",
+      "name": "VolksPage — Transmissão Gol primeira geração",
+      "url": "https://www.volkspage.net/technik/fichas/cambiolinhagolg1.htm",
+      "vehicle": [
+        "Gol G1"
+      ],
+      "content": [
+        "código de transmissão",
+        "relações",
+        "folga pedal embreagem",
+        "lubrificante"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "fonte_secundária; validar aplicação por código",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-08",
+      "name": "VolksPage — Conheça seu VW a Ar",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/conheca_seu_vw_a_ar.pdf",
+      "vehicle": [
+        "Fusca",
+        "Kombi"
+      ],
+      "content": [
+        "documentação técnica VW a ar"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "obra_de_terceiro; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-09",
+      "name": "VolksPage — Conheça seu Passat",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/conheca_seu_passat.pdf",
+      "vehicle": [
+        "Passat"
+      ],
+      "content": [
+        "documentação técnica Passat"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "obra_de_terceiro; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-10",
+      "name": "VolksPage — Manual proprietário Gol GTS 1988",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/manualdoproprietario_vwgolgts1988.pdf",
+      "vehicle": [
+        "Gol GTS 1.8S 1988"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-11",
+      "name": "VolksPage — Manual proprietário Fusca 1982",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/manualdoproprietario_vwfusca1982.pdf",
+      "vehicle": [
+        "Fusca 1982"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-12",
+      "name": "VolksPage — Catálogo peças Fusca 1600",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/catalogosimplificado_vwfusca1600.pdf",
+      "vehicle": [
+        "Fusca 1600"
+      ],
+      "content": [
+        "catálogo de peças",
+        "montagem"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "edição_e_direitos_a_validar",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-13",
+      "name": "VolksPage — Catálogo peças Passat 1977",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/catalogosimplificado_vwpassat1977.pdf",
+      "vehicle": [
+        "Passat 1977"
+      ],
+      "content": [
+        "catálogo de peças",
+        "montagem"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "edição_e_direitos_a_validar",
+      "publication_status": "link_only"
+    }
+  ]
+}
