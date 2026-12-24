@@ -92,6 +92,6 @@ jobs:
 
       - name: Review dependency changes
         if: steps.manifests.outputs.has_lockfile == 'true'
-        uses: actions/dependency-review-action@v4
+        uses: actions/dependency-review-action@v5
         with:
           fail-on-severity: high
