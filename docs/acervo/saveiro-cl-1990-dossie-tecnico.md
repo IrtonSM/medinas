@@ -84,3 +84,60 @@ Preencher antes de selecionar manual e diagrama específicos:
 - Obter sumário/amostra do catálogo de peças Saveiro 1982–1997 para verificar o recorte de 1990.
 - Localizar diagrama elétrico com identificação de ano, motor e sistema.
 - Fotografar/registrar o código gravado no motor e a etiqueta de identificação para validar a variante CHT e selecionar a documentação elétrica/mecânica correta.
+
+## 9. Identificação técnica do CHT 1.6 a gasolina — pesquisa complementar
+
+### 9.1 Aplicação encontrada
+
+O catálogo Motorservice identifica a aplicação **Volkswagen Saveiro CL, geração G1, motor CHT, código técnico UZ, 1.6 L 8V SOHC, gasolina**, com potência catalogada de 78 cv e faixa de aplicação de 1989 a 1993. A mesma referência também lista Saveiro GL e Sunset com a mesma família/código técnico.
+
+**Interpretação:** UZ é o código técnico de aplicação indicado pelo catálogo de fornecedor. Não deve ser confundido automaticamente com o número de série gravado no bloco. A identificação individual do exemplar continua pendente de conferência física/documental.
+
+Fonte: [Motorservice — aplicação Saveiro CL CHT UZ](https://catweb.ms-motorservice.com.br/detalhes.php?cw_ie_tp=0&cw_ordenacao=cw-ordena-numero-produto&cw_pgAtual=391&cw_produtoAtivo=CodigoProduto%3C%212%21%3E2244&retornaJSON=1%2C1%2C1%2C1).
+
+### 9.2 Parâmetros gerais do motor CHT 1.6
+
+A apostila Ford de treinamento **Motores CHT**, edição 08/87, apresenta uma tabela geral para o motor 1.6 gasolina/álcool. Para a coluna 1.6, registra:
+
+| Parâmetro | Valor publicado |
+|---|---:|
+| Arquitetura | 4 cilindros em linha |
+| Cilindrada | 1.555 cm³ |
+| Diâmetro x curso | 77,0 x 83,5 mm |
+| Taxa de compressão — gasolina | 8:1 |
+| Potência líquida — gasolina | 54,2 kW (73,7 cv) a 5.200 rpm |
+| Torque líquido — gasolina | 123,5 Nm (12,6 mkgf) a 2.400 rpm |
+| Carburador | 2 venturis |
+| Ordem de ignição | 1-3-4-2 |
+| Avanço inicial indicado | 13° APMS a 900 rpm |
+| Marcha lenta indicada | 900 ± 50 rpm |
+| Folga de válvulas a frio | Admissão 0,15 mm; escape 0,20 mm |
+| Folga de válvulas a quente | Admissão 0,25 mm; escape 0,30 mm |
+| Folga dos eletrodos das velas | 0,6 a 0,8 mm |
+| Vela listada | Motorcraft B-AGPR32C |
+
+**Limite de aplicação:** essa apostila é material de treinamento Ford, edição 08/87, e apresenta dados gerais da família CHT. Ela própria orienta consultar o manual de serviço e boletins específicos do veículo para valores de manutenção. Portanto, esses números são referências preliminares do motor CHT 1.6, não uma ficha de regulagem homologada especificamente para a Saveiro CL 1990 UZ.
+
+Fonte: [Apostila Ford — Manual Motor CHT, edição 08/87](https://www.volkspage.net/technik/manuaisecatalogos/01/manual_cht.pdf), especialmente seção “Especificações”, páginas impressas 54–55.
+
+### 9.3 Divergência de potência a resolver
+
+O catálogo Motorservice atribui **78 cv** à aplicação Saveiro CL CHT UZ (1989–1993). A apostila Ford de treinamento apresenta **73,7 cv líquidos** para a configuração genérica CHT 1.6 a gasolina. Não tratar os números como equivalentes: podem refletir aplicação, calibração ou critério de medição distintos. Para fechar o valor do exemplar, buscar manual/boletim VW da Saveiro e documentação de homologação da versão.
+
+### 9.4 Carburador e ignição
+
+A apostila Ford descreve carburador de dois venturis, ordem de ignição 1-3-4-2 e parâmetros gerais de avanço/marcha lenta. Uma fonte técnica secundária sobre CHT 1.6 gasolina cita o carburador Solex 30/34 BLFA para uma configuração CHT 1.6-L, mas não comprova que seja o carburador original instalado na Saveiro CL 1990. Confirmar pela identificação estampada no corpo do carburador antes de comprar peças ou aplicar giclês/regulagens.
+
+Fonte complementar: [Autoentusiastas — CHT 1,6-L atualizado](https://autoentusiastas.com.br/2020/08/cht-16-l-atualizado-por-jacson-maffessoni/).
+
+### 9.5 Identificadores informados pelo proprietário
+
+O proprietário informou duas marcações associadas ao motor. Por segurança e privacidade, os números completos não são reproduzidos neste arquivo público. Eles devem ser mantidos na ficha privada do veículo e conferidos por fotografia da gravação, sem raspar ou alterar a superfície.
+
+### 9.6 Próximas verificações
+
+1. Fotografar a gravação do bloco e confirmar a localização e leitura de cada marcação.
+2. Fotografar o carburador e registrar fabricante, modelo e códigos estampados.
+3. Registrar distribuidor, módulo/bobina e configuração dos cabos.
+4. Localizar manual de oficina/boletim VW específico da Saveiro CL CHT 1990.
+5. Não aplicar os valores gerais da apostila Ford como regulagem final sem cruzamento com documentação VW da aplicação UZ.
