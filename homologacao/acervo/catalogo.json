@@ -131,5 +131,139 @@
     "em_validacao",
     "aguardando_autorizacao",
     "em_pesquisa"
+  ],
+  "research_sources": [
+    {
+      "id": "L02-01",
+      "name": "VW SP2 Club — arquivo técnico",
+      "url": "https://vwsp2club.com.br/downloads/",
+      "vehicle": [
+        "SP1",
+        "SP2",
+        "Brasília"
+      ],
+      "content": [
+        "manual do proprietário",
+        "catálogo de peças",
+        "diagrama elétrico",
+        "especificações técnicas",
+        "carburadores"
+      ],
+      "availability": "gratuito no portal",
+      "rights_status": "aguardando_autorizacao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-09",
+      "name": "TheSamba — diagramas Type 1",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt1.php",
+      "vehicle": [
+        "Fusca"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-10",
+      "name": "TheSamba — diagramas Type 2",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt2.php",
+      "vehicle": [
+        "Kombi"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-11",
+      "name": "TheSamba — diagramas Type 3",
+      "url": "https://www.thesamba.com/vw/archives/info/wiringt3.php",
+      "vehicle": [
+        "Type 3"
+      ],
+      "content": [
+        "diagramas elétricos"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "proibida_republicacao_sem_permissao",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-13",
+      "name": "Coffee Motors — manual Gol BX 1982",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-bx-1982/",
+      "vehicle": [
+        "Gol BX 1982"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-14",
+      "name": "Coffee Motors — manual Gol BX 1985",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-bx-1985/",
+      "vehicle": [
+        "Gol BX 1985"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-15",
+      "name": "Coffee Motors — manual Gol GT 1986",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-gt-1986/",
+      "vehicle": [
+        "Gol GT 1986"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-17",
+      "name": "Coffee Motors — manual Gol 1993",
+      "url": "https://coffeemotors.com.br/manual-do-proprietario-volkswagen-gol-1993/",
+      "vehicle": [
+        "Gol 1993"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L02-18",
+      "name": "Coffee Motors — índice Volkswagen",
+      "url": "https://coffeemotors.com.br/category/manuais/manuais-do-proprietario/manuais-volkswagen/",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "manuais do proprietário"
+      ],
+      "availability": "download gratuito anunciado por documento",
+      "rights_status": "origem_e_licenca_nao_comprovadas",
+      "publication_status": "link_only"
+    }
   ]
 }
