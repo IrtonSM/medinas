@@ -154,3 +154,57 @@ Registro editorial:
 Esses números devem permanecer em campos distintos. O valor de 76 cv é transcrição relatada de documento CSV e não deve ser apresentado como potência original homologada pela Volkswagen sem conferência do documento e da base de homologação correspondente.
 
 **Próxima ação documental:** quando disponível, conferir no CSV o campo exato, unidade, observações e eventual referência a alteração/modificação. Não publicar identificadores pessoais ou números completos do veículo/motor no repositório público.
+
+## 11. Continuação da pesquisa — manual, alimentação e dados de referência
+
+### 11.1 Manual do proprietário
+
+Foi localizada uma oferta comercial de manual identificado como **Gol e Saveiro 1987 a 1990**, com 58 páginas. A descrição informa reprodução impressa em alta resolução, não confirma que seja exemplar original de fábrica nem apresenta ISBN/código editorial VW. Tratar como pista para consulta; antes de comprar, solicitar fotos do miolo, capa, edição e páginas de identificação.
+
+Fonte: [Manuais Impressos — Manual do Proprietário Gol/Saveiro 1987–1990](https://www.manuaisimpressos.com.br/manual-do-proprietario/volkswagen/manual-do-proprietario-gol-saveiro-1987-a-1990).
+
+### 11.2 Dados gerais CHT 1.6 a gasolina
+
+A cópia consultada do manual técnico CHT apresenta para o motor 1.6:
+- Cilindrada: 1.555 cm³.
+- Diâmetro x curso: 77,0 x 83,5 mm.
+- Taxa de compressão gasolina: 8:1.
+- Potência máxima líquida: 54,2 kW (73,7 cv) a 5.200 rpm.
+- Torque máximo líquido: 123,5 Nm (12,6 mkgf) a 2.400 rpm.
+- Carburador: dois venturis.
+- Ordem de ignição: 1-3-4-2.
+- Avanço inicial indicado: 13° APMS a 900 rpm.
+- Marcha lenta indicada: 900 ± 50 rpm.
+- Folga de válvulas a frio: admissão 0,15 mm; escape 0,20 mm.
+- Folga de válvulas a quente: admissão 0,25 mm; escape 0,30 mm.
+
+Esses são dados gerais da documentação CHT consultada e devem ser confirmados com documentação específica da aplicação VW/Saveiro antes de regulagem ou manutenção.
+
+Fonte: [Manual CHT — tabela de especificações e regulagens](https://www.volkspage.net/technik/manuaisecatalogos/01/manual_cht.pdf#page=54).
+
+### 11.3 Carburador — hipótese de aplicação a confirmar
+
+Uma referência comercial/técnica secundária associa o Brosol/Solex **30/34 BLFA**, código Brosol 130507 / VW 029.129.015.57, à linha BX 1.6 gasolina (AE/CHT) de Gol, Voyage, Parati e Saveiro a partir de novembro de 1989. Outra matéria técnica sobre o CHT 1.6 gasolina também identifica o Solex 30/34 BLFA como carburador original da versão.
+
+Isso torna o 30/34 BLFA uma hipótese forte para inspeção, mas não confirma que seja o carburador atualmente instalado no exemplar nem que nunca tenha sido substituído. Fotografar a plaqueta/gravação e o corpo do carburador antes de especificar reparos ou calibração.
+
+Fontes:
+- [Autoentusiastas — CHT 1,6-L atualizado](https://autoentusiastas.com.br/2020/08/cht-16-l-atualizado-por-jacson-maffessoni/).
+- [Carburador Brasil — Brosol/Solex 30/34 BLFA](https://carburadorbrasil.blogspot.com/2013/07/carburadores.html).
+
+### 11.4 Potência — manter critérios separados
+
+- **76 cv:** valor informado pelo proprietário como constante no CSV; documento não foi inspecionado.
+- **73,7 cv:** potência máxima líquida indicada no manual técnico CHT consultado para 1.6 gasolina, segundo ABNT NBR 5484.
+- **78 cv:** potência indicada no catálogo Motorservice para a aplicação Saveiro CL CHT UZ gasolina, 1989–1993.
+
+Não converter nem substituir um valor pelo outro. São referências documentais distintas e podem refletir critérios de declaração/medição diferentes.
+
+### 11.5 Próximos itens para inspeção do exemplar
+
+- Carburador: marca, modelo, código e eventuais adaptações.
+- Distribuidor: fabricante e código da peça.
+- Bobina/módulo de ignição: identificação e chicote.
+- Etiqueta de dados do veículo: código de motor, transmissão e pintura, se presentes.
+- CSV: conferir o campo exato que registra 76 cv, sem publicar identificadores pessoais.
+
