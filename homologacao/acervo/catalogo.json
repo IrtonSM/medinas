@@ -378,6 +378,209 @@
       "availability": "conta grátis/test-drive anunciado; acesso permanente não confirmado",
       "rights_status": "termos_de_acesso_a_validar",
       "publication_status": "pending_access"
+    },
+    {
+      "id": "L04-01",
+      "name": "VolksPage — Manual técnico motor AP2000 EA-827",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/03/manual_ap2000.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro",
+        "Santana"
+      ],
+      "content": [
+        "manutenção motor AP 2.0"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos; site_com_direitos_reservados",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-02",
+      "name": "VolksPage — Manual técnico motor AP1800 EA-827",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/03/manual_ap1800.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro",
+        "Santana"
+      ],
+      "content": [
+        "manutenção motor AP 1.8"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-03",
+      "name": "VolksPage — Manual manutenção CHT/AE",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/manual_cht.pdf",
+      "vehicle": [
+        "Gol",
+        "Voyage",
+        "Parati",
+        "Saveiro"
+      ],
+      "content": [
+        "manutenção motor CHT/AE"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "material_colaborativo; licença_nao_identificada",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-04",
+      "name": "VolksPage — Tabela carburação Brosol",
+      "url": "https://www.volkspage.net/technik/brosol/index.html",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "parâmetros de carburadores Brosol"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-05",
+      "name": "VolksPage — Tabela carburação Weber",
+      "url": "https://www.volkspage.net/technik/weber/index.html",
+      "vehicle": [
+        "Volkswagen clássicos"
+      ],
+      "content": [
+        "parâmetros de carburadores Weber"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-06",
+      "name": "VolksPage — Transmissões VW do Brasil",
+      "url": "https://www.volkspage.net/technik/fichas/index.htm",
+      "vehicle": [
+        "Gol G1",
+        "Parati G1",
+        "Saveiro G1",
+        "Voyage"
+      ],
+      "content": [
+        "relações de transmissão",
+        "códigos de câmbio"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "fonte_secundária; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-07",
+      "name": "VolksPage — Transmissão Gol primeira geração",
+      "url": "https://www.volkspage.net/technik/fichas/cambiolinhagolg1.htm",
+      "vehicle": [
+        "Gol G1"
+      ],
+      "content": [
+        "código de transmissão",
+        "relações",
+        "folga pedal embreagem",
+        "lubrificante"
+      ],
+      "availability": "consulta gratuita",
+      "rights_status": "fonte_secundária; validar aplicação por código",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-08",
+      "name": "VolksPage — Conheça seu VW a Ar",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/conheca_seu_vw_a_ar.pdf",
+      "vehicle": [
+        "Fusca",
+        "Kombi"
+      ],
+      "content": [
+        "documentação técnica VW a ar"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "obra_de_terceiro; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-09",
+      "name": "VolksPage — Conheça seu Passat",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/01/conheca_seu_passat.pdf",
+      "vehicle": [
+        "Passat"
+      ],
+      "content": [
+        "documentação técnica Passat"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "obra_de_terceiro; direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-10",
+      "name": "VolksPage — Manual proprietário Gol GTS 1988",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/manualdoproprietario_vwgolgts1988.pdf",
+      "vehicle": [
+        "Gol GTS 1.8S 1988"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-11",
+      "name": "VolksPage — Manual proprietário Fusca 1982",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/manualdoproprietario_vwfusca1982.pdf",
+      "vehicle": [
+        "Fusca 1982"
+      ],
+      "content": [
+        "manual do proprietário"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "direitos_nao_esclarecidos",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-12",
+      "name": "VolksPage — Catálogo peças Fusca 1600",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/catalogosimplificado_vwfusca1600.pdf",
+      "vehicle": [
+        "Fusca 1600"
+      ],
+      "content": [
+        "catálogo de peças",
+        "montagem"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "edição_e_direitos_a_validar",
+      "publication_status": "link_only"
+    },
+    {
+      "id": "L04-13",
+      "name": "VolksPage — Catálogo peças Passat 1977",
+      "url": "https://www.volkspage.net/technik/manuaisecatalogos/02/catalogosimplificado_vwpassat1977.pdf",
+      "vehicle": [
+        "Passat 1977"
+      ],
+      "content": [
+        "catálogo de peças",
+        "montagem"
+      ],
+      "availability": "download gratuito anunciado",
+      "rights_status": "edição_e_direitos_a_validar",
+      "publication_status": "link_only"
     }
   ]
 }
