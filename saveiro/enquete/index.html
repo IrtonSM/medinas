@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enquete da Bandida — Garage Medina</title>
+<meta name="description" content="Toque numa cor e veja como a Saveiro quadrada Bandida fica em seis azuis clássicos Volkswagen. Vote nos comentários do Instagram.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#07142b;color:#fff}
+header{padding:28px 18px 10px;text-align:center}h1{margin:0;font-size:clamp(28px,6vw,52px);letter-spacing:.5px}
+.sub{color:#b2d3ff;font-size:clamp(16px,3vw,20px);margin:10px auto 0;max-width:760px;line-height:1.45}
+main{max-width:1100px;margin:0 auto;padding:18px}
+.car{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);background:#0b1e3f}
+.car img{display:block;width:100%;height:auto;transition:opacity .25s}
+.badge{position:absolute;left:16px;bottom:16px;background:rgba(7,20,43,.88);border:2px solid #fff;border-radius:999px;padding:10px 18px;font-weight:bold;font-size:clamp(16px,3.4vw,24px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+button{border:3px solid transparent;border-radius:16px;padding:16px 10px;color:#fff;font-size:17px;font-weight:bold;cursor:pointer;min-height:76px}
+button small{display:block;font-weight:normal;opacity:.9;margin-top:4px}
+button.active{border-color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.vote{display:block;text-align:center;background:#e1306c;color:#fff;text-decoration:none;font-weight:bold;font-size:20px;border-radius:16px;padding:18px;margin:8px 0 4px}
+.note{text-align:center;color:#b2d3ff;line-height:1.5}
+footer{text-align:center;color:#8fb6ea;padding:24px 16px 34px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<header>
+<h1>🚙💙 ENQUETE DA BANDIDA</h1>
+<p class="sub">Toque numa cor e veja na hora como a Saveiro quadrada fica. Depois vote comentando o número ou o nome da cor no Instagram.</p>
+</header>
+<main>
+<div class="car"><img id="foto" src="img/monaco.jpg" alt="Saveiro quadrada Bandida em Azul Mônaco perolizado"><div class="badge" id="nome">1 · Azul Mônaco perolizado</div></div>
+<div class="grid" id="cores"></div>
+<a class="vote" href="https://www.instagram.com/p/DhQEP3bD3tr/" target="_blank" rel="noopener">Votar nos comentários do Instagram</a>
+<p class="note">Imagem de simulação da Bandida restaurada. As cores são referências de azuis clássicos Volkswagen.</p>
+</main>
+<footer>Garage Medina · <a href="https://saveiro.garagemedina.com.br">A história da Saveiro</a> · <a href="https://www.instagram.com/garagemedina/">@garagemedina</a></footer>
+<script>
+const cores=[
+{n:1,nome:'Azul Mônaco perolizado',desc:'o azul do Gol GTI',img:'img/monaco.jpg',bg:'#183e84'},
+{n:2,nome:'Azul Boreal metálico',desc:'azul médio vivo',img:'img/boreal.jpg',bg:'#2369aa'},
+{n:3,nome:'Azul Índico metálico',desc:'azul royal',img:'img/indico.jpg',bg:'#145291'},
+{n:4,nome:'Azul Celeste metálico',desc:'azul claro',img:'img/celeste.jpg',bg:'#5ca5cd'},
+{n:5,nome:'Azul Astral',desc:'marinho bem escuro',img:'img/astral.jpg',bg:'#0a1c48'},
+{n:6,nome:'Azul Ametista perolizado',desc:'reflexo roxo na luz',img:'img/ametista.jpg',bg:'#3e308c'}];
+const foto=document.getElementById('foto'),nome=document.getElementById('nome'),grid=document.getElementById('cores');
+cores.forEach((c,i)=>{const b=document.createElement('button');b.style.background=c.bg;b.innerHTML=c.n+' · '+c.nome+'<small>'+c.desc+'</small>';if(i===0)b.classList.add('active');b.onclick=()=>{foto.style.opacity=.35;const pre=new Image();pre.onload=()=>{foto.src=c.img;foto.alt='Saveiro quadrada Bandida em '+c.nome;nome.textContent=c.n+' · '+c.nome;foto.style.opacity=1};pre.src=c.img;document.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active')};grid.appendChild(b)});
+cores.forEach(c=>{const p=new Image();p.src=c.img});
+</script>
+</body>
+</html>

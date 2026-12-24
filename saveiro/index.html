@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Garage Medina — restauração de uma VW Saveiro quadrada azul. Etapa atual: funilaria e pintura na BengalaCar, em Guarulhos/SP." />
+    <link rel="icon" href="data:," />
+    <link rel="canonical" href="https://saveiro.garagemedina.com.br/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:site_name" content="Garage Medina" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://saveiro.garagemedina.com.br/" />
+    <meta property="og:title" content="Saveiro Quadrada em restauração — Garage Medina" />
+    <meta property="og:description" content="Diário público da restauração de uma VW Saveiro quadrada azul: funilaria e pintura na BengalaCar, em Guarulhos/SP. 11 fotos e R$ 8.000 registrados." />
+    <meta property="og:image" content="https://saveiro.garagemedina.com.br/og-saveiro.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Saveiro Quadrada em restauração — Garage Medina" />
+    <meta name="twitter:description" content="Diário público da restauração de uma VW Saveiro quadrada azul: funilaria e pintura na BengalaCar, em Guarulhos/SP." />
+    <meta name="twitter:image" content="https://saveiro.garagemedina.com.br/og-saveiro.jpg" />
+
+    <title>Saveiro Quadrada em restauração — Garage Medina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #e7edf4;
+        --surface: #f6f9fc;
+        --surface-2: #dde7f1;
+        --ink: #0a1e3c;
+        --muted: #46586e;
+        --blue: #1450c8;
+        --blue-deep: #071c3d;
+        --orange: #e85d04;
+        --orange-soft: #fdeadd;
+        --green: #14743c;
+        --green-soft: #dcf0e2;
+        --line: #c3d0df;
+        --hero-ink: #eef4fc;
+        --hero-muted: #aec3dd;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #061222;
+          --surface: #0c1f38;
+          --surface-2: #122a49;
+          --ink: #eaf1fa;
+          --muted: #a8bdd3;
+          --blue: #6b9bff;
+          --orange: #fb923c;
+          --orange-soft: #3a2410;
+          --green: #5fd68d;
+          --green-soft: #10301d;
+          --line: #23405f;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      a { color: inherit; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 480px at 85% -10%, rgba(20, 80, 200, .55), transparent 60%),
+          linear-gradient(160deg, #0a2650 0%, var(--blue-deep) 62%, #04122a 100%);
+        color: var(--hero-ink);
+        overflow: hidden;
+      }
+      .topbar {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 18px 0 6px; flex-wrap: wrap;
+      }
+      .brand {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        letter-spacing: .14em; text-transform: uppercase; font-size: 1.05rem;
+      }
+      .brand span { color: #f59e0b; }
+      .topbar a.site-link {
+        display: inline-flex; align-items: center; min-height: 44px;
+        color: var(--hero-muted); text-decoration: none; font-weight: 600; font-size: .95rem;
+        padding: 6px 2px;
+      }
+      .topbar a.site-link:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+
+      .hero-grid {
+        display: grid; grid-template-columns: 1.05fr .95fr; gap: 44px;
+        align-items: center; padding: 34px 0 52px;
+      }
+      .status-pill {
+        display: inline-flex; align-items: center; gap: 9px;
+        border: 1px solid rgba(245, 158, 11, .55); color: #fcd9a0;
+        background: rgba(245, 158, 11, .12);
+        border-radius: 999px; padding: 7px 14px;
+        font-weight: 600; font-size: .92rem;
+      }
+      .status-pill .dot {
+        width: 9px; height: 9px; border-radius: 50%; background: #f59e0b; flex: none;
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+      h1 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        text-transform: uppercase; line-height: .94; letter-spacing: .01em;
+        font-size: clamp(3.2rem, 8.5vw, 6rem); margin: 20px 0 6px;
+      }
+      h1 .azul { color: #6b9bff; }
+      .frase {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 600;
+        font-size: clamp(1.5rem, 3.4vw, 2.1rem); line-height: 1.15;
+        color: #f5a83d; margin: 10px 0 16px;
+      }
+      .hero p.lead { color: var(--hero-muted); font-size: 1.12rem; max-width: 34rem; margin: 0 0 28px; }
+      .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px; min-height: 48px;
+        padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 1rem;
+        text-decoration: none; border: 1px solid transparent;
+        transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn-primary { background: #e85d04; color: #fff; }
+      .btn-primary:hover { background: #f26d14; }
+      .btn-ghost { border-color: rgba(174, 195, 221, .5); color: var(--hero-ink); }
+      .btn-ghost:hover { border-color: #fff; }
+
+      .hero-figure { margin: 0; }
+      .hero-figure img {
+        display: block; width: 100%; height: auto; aspect-ratio: 1080 / 659; object-fit: cover;
+        border-radius: 16px; border: 1px solid rgba(174, 195, 221, .35);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+      }
+      .hero-figure figcaption { color: var(--hero-muted); font-size: .88rem; margin-top: 10px; }
+
+      /* ---------- Faixa de dados ---------- */
+      .facts {
+        display: grid; grid-template-columns: repeat(4, 1fr);
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        margin: -30px auto 0; position: relative; overflow: hidden;
+        box-shadow: 0 14px 34px rgba(7, 28, 61, .14);
+      }
+      .fact { padding: 20px 22px; }
+      .fact + .fact { border-left: 1px solid var(--line); }
+      .fact .rotulo {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 600;
+        text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; color: var(--muted);
+        margin: 0 0 4px;
+      }
+      .fact .valor { font-weight: 700; font-size: 1.18rem; line-height: 1.25; margin: 0; }
+      .fact .valor small { display: block; font-weight: 500; font-size: .92rem; color: var(--muted); }
+      .badge-pago {
+        display: inline-block; background: var(--green-soft); color: var(--green);
+        font-weight: 700; font-size: .82rem; border-radius: 999px; padding: 2px 10px;
+        vertical-align: 2px; margin-left: 6px;
+      }
+
+      /* ---------- Seções ---------- */
+      section.bloco { padding: 58px 0 6px; }
+      h2 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        text-transform: uppercase; letter-spacing: .02em; line-height: 1.02;
+        font-size: clamp(2rem, 4.6vw, 2.9rem); margin: 0 0 14px;
+      }
+      h2 .num { color: var(--orange); }
+      .cols { display: grid; grid-template-columns: 1.15fr .85fr; gap: 44px; align-items: start; }
+      .cols p { color: var(--muted); margin: 0 0 16px; max-width: 36rem; }
+      .cols p strong { color: var(--ink); }
+      blockquote.frase-grande {
+        margin: 0; padding: 26px 28px; background: var(--blue-deep); color: var(--hero-ink);
+        border-radius: 16px; font-family: "Barlow Condensed", sans-serif; font-weight: 600;
+        font-size: clamp(1.7rem, 3.6vw, 2.3rem); line-height: 1.15;
+      }
+      blockquote.frase-grande footer {
+        font-family: "Barlow", sans-serif; font-size: .95rem; font-weight: 600;
+        color: #f5a83d; margin-top: 14px; letter-spacing: .04em;
+      }
+
+      /* Etapa atual */
+      .etapa {
+        display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        padding: 26px 28px;
+      }
+      .etapa .icone {
+        width: 64px; height: 64px; border-radius: 14px; flex: none;
+        background: var(--orange-soft); color: var(--orange);
+        display: grid; place-items: center;
+      }
+      .etapa h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 1.7rem; font-weight: 700;
+        text-transform: uppercase; margin: 0 0 4px; line-height: 1.05;
+      }
+      .etapa p { margin: 0; color: var(--muted); }
+      .etapa .agora {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: .1em;
+        text-transform: uppercase; color: var(--orange); font-size: 1rem; white-space: nowrap;
+      }
+      .nota { color: var(--muted); margin: 16px 2px 0; max-width: 42rem; }
+
+      /* Histórico em fotos */
+      .historico-intro { color: var(--muted); max-width: 42rem; margin: 0 0 8px; }
+      .historico-intro strong { color: var(--ink); }
+      .capitulo { margin-top: 40px; }
+      .capitulo-cabeca {
+        display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+        border-top: 2px solid var(--ink); padding-top: 16px; margin-bottom: 20px;
+      }
+      .capitulo-cabeca .cap-num {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: .12em;
+        text-transform: uppercase; color: var(--orange); font-size: 1rem; white-space: nowrap;
+      }
+      .capitulo-cabeca h3 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.02; margin: 0;
+      }
+      .capitulo-cabeca p { color: var(--muted); margin: 0; flex: 1 1 260px; }
+      .grade-fotos { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+      figure.foto {
+        margin: 0; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+      }
+      figure.foto.g7 { grid-column: span 7; }
+      figure.foto.g5 { grid-column: span 5; }
+      figure.foto.g12 { grid-column: span 12; }
+      .foto-btn {
+        display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in;
+        position: relative; overflow: hidden;
+      }
+      .foto-btn img {
+        display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+        transition: transform .45s cubic-bezier(.22, .8, .3, 1);
+      }
+      figure.foto.g12 .foto-btn img { aspect-ratio: 21 / 9; object-position: center 62%; }
+      figure.foto.alta .foto-btn img { aspect-ratio: 4 / 5; object-position: center 42%; }
+      .foto-btn:hover img, .foto-btn:focus-visible img { transform: scale(1.035); }
+      .foto-btn:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
+      .foto-btn .foto-num {
+        position: absolute; left: 14px; top: 14px;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1rem;
+        letter-spacing: .08em; color: #fff; background: rgba(7, 28, 61, .78);
+        border-radius: 999px; padding: 3px 12px;
+      }
+      figure.foto figcaption { padding: 16px 20px 18px; }
+      figure.foto figcaption strong {
+        display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        text-transform: uppercase; letter-spacing: .03em; font-size: 1.3rem; line-height: 1.1;
+        margin-bottom: 4px;
+      }
+      figure.foto figcaption span { color: var(--muted); }
+      .historico-fim {
+        margin-top: 26px; background: var(--orange-soft); border-radius: 16px;
+        padding: 22px 26px; color: var(--ink);
+      }
+      .historico-fim strong { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 1.25rem; }
+      .historico-fim p { margin: 4px 0 0; color: var(--muted); }
+      .agradecimento {
+        margin-top: 18px; background: var(--blue-deep); color: var(--hero-ink);
+        border-radius: 16px; padding: 26px 28px;
+        display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center;
+      }
+      .agradecimento h4 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: clamp(1.7rem, 3.4vw, 2.2rem); line-height: 1.05; margin: 0 0 8px;
+      }
+      .agradecimento h4 span { color: #f5a83d; }
+      .agradecimento p { margin: 0; color: var(--hero-muted); max-width: 38rem; }
+      .agradecimento-nomes {
+        list-style: none; margin: 0; padding: 0;
+        display: flex; flex-direction: column; gap: 8px; min-width: 150px;
+      }
+      .agradecimento-nomes li {
+        border: 1px solid rgba(174, 195, 221, .45); border-radius: 999px;
+        padding: 7px 16px; font-weight: 700; text-align: center; white-space: nowrap;
+      }
+      @media (max-width: 640px) {
+        .agradecimento { grid-template-columns: 1fr; gap: 18px; padding: 24px 22px; }
+        .agradecimento-nomes { flex-direction: row; flex-wrap: wrap; }
+        .agradecimento-nomes li { flex: 1 1 auto; }
+      }
+
+      /* Lightbox */
+      dialog#lightbox {
+        border: 0; padding: 0; background: transparent; max-width: min(94vw, 980px); width: 100%;
+        color: #fff;
+      }
+      dialog#lightbox::backdrop { background: rgba(3, 10, 24, .92); }
+      .lb-caixa { position: relative; }
+      .lb-caixa img {
+        display: block; width: 100%; height: auto; max-height: 76vh; object-fit: contain;
+        border-radius: 14px; background: #0a1e3c;
+      }
+      .lb-legenda { padding: 14px 4px 0; font-size: 1.02rem; }
+      .lb-legenda strong { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 1.3rem; display: block; }
+      .lb-legenda span { color: #aec3dd; }
+      .lb-btn {
+        position: absolute; top: 14px; width: 48px; height: 48px; border-radius: 50%;
+        border: 1px solid rgba(255,255,255,.45); background: rgba(7,28,61,.72); color: #fff;
+        font-size: 1.35rem; line-height: 1; cursor: pointer; display: grid; place-items: center;
+      }
+      .lb-btn:hover { background: rgba(7,28,61,.95); }
+      .lb-fechar { right: 14px; }
+      .lb-anterior { left: 14px; top: 50%; transform: translateY(-50%); }
+      .lb-proxima { right: 14px; top: 50%; transform: translateY(-50%); }
+      .lb-contador {
+        position: absolute; left: 14px; top: 14px; background: rgba(7,28,61,.72);
+        border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: .92rem;
+      }
+
+      /* Investimento */
+      .invest {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        padding: 30px 28px;
+      }
+      .invest-topo {
+        display: flex; justify-content: space-between; align-items: flex-end;
+        gap: 20px; flex-wrap: wrap; margin-bottom: 22px;
+      }
+      .invest .rotulo-total {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase;
+        letter-spacing: .12em; color: var(--muted); font-size: .92rem; margin: 0;
+      }
+      .invest .total {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; line-height: 1;
+        font-size: clamp(3rem, 7vw, 4.4rem); margin: 2px 0 0; color: var(--blue);
+        font-variant-numeric: tabular-nums;
+      }
+      .invest .total .centavos { font-size: .45em; color: var(--muted); }
+      .linha-gasto {
+        display: flex; justify-content: space-between; align-items: center; gap: 16px;
+        padding: 16px 0 12px; border-top: 1px solid var(--line); flex-wrap: wrap;
+      }
+      .linha-gasto .nome { font-weight: 700; font-size: 1.08rem; }
+      .linha-gasto .nome small { display: block; font-weight: 500; color: var(--muted); font-size: .92rem; }
+      .linha-gasto .preco { font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .barra { height: 12px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+      .barra .preenchimento {
+        height: 100%; width: 0; border-radius: 999px;
+        background: linear-gradient(90deg, var(--blue), #f59e0b);
+        transition: width 1.1s cubic-bezier(.22, .8, .3, 1);
+      }
+      .barra-legenda { color: var(--muted); font-size: .92rem; margin: 10px 0 0; }
+
+      /* Acompanhe */
+      .acompanhe {
+        background: linear-gradient(150deg, #0a2650, var(--blue-deep) 70%);
+        color: var(--hero-ink); border-radius: 20px; padding: 38px 34px;
+        display: grid; grid-template-columns: 1.1fr .9fr; gap: 34px; align-items: center;
+      }
+      .acompanhe h2 { margin-bottom: 10px; }
+      .acompanhe p { color: var(--hero-muted); margin: 0; max-width: 30rem; }
+      .acompanhe .links { display: flex; flex-direction: column; gap: 12px; }
+      .link-card {
+        display: flex; align-items: center; gap: 14px; min-height: 56px;
+        background: rgba(255, 255, 255, .06); border: 1px solid rgba(174, 195, 221, .35);
+        border-radius: 12px; padding: 14px 18px; text-decoration: none; font-weight: 700;
+        transition: background .15s ease, border-color .15s ease;
+      }
+      .link-card:hover { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .7); }
+      .link-card small { display: block; font-weight: 500; color: var(--hero-muted); font-size: .9rem; }
+      .link-card .seta { margin-left: auto; color: #f5a83d; font-size: 1.25rem; flex: none; }
+      .link-card svg { flex: none; color: #f5a83d; }
+
+      footer.rodape {
+        padding: 44px 0 calc(40px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        color: var(--muted); font-size: .95rem;
+        display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      }
+      footer.rodape a { font-weight: 600; }
+
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 30px; padding: 22px 0 58px; }
+        .facts { grid-template-columns: 1fr 1fr; }
+        .fact:nth-child(3) { border-left: none; }
+        .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
+        .cols { grid-template-columns: 1fr; gap: 26px; }
+        figure.foto.g7, figure.foto.g5 { grid-column: span 12; }
+        figure.foto.g12 .foto-btn img { aspect-ratio: 4 / 3; object-position: center; }
+        .acompanhe { grid-template-columns: 1fr; padding: 30px 24px; }
+        section.bloco { padding-top: 44px; }
+      }
+      @media (max-width: 520px) {
+        body { font-size: 16px; }
+        .etapa { grid-template-columns: auto 1fr; padding: 22px; }
+        .etapa .agora { grid-column: 2; }
+        .etapa .icone { width: 54px; height: 54px; }
+        .invest { padding: 24px 20px; }
+        .fact { padding: 16px 18px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <div class="topbar">
+          <div class="brand">Garage <span>Medina</span></div>
+          <a class="site-link" href="https://garagemedina.com.br/" target="_blank" rel="noopener">garagemedina.com.br — Garagem dos quadradinhos ↗</a>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <span class="status-pill"><span class="dot" aria-hidden="true"></span> Em restauração · funilaria e pintura</span>
+            <h1>Saveiro<br /><span class="azul">quadrada</span></h1>
+            <p class="frase">“Reformando um carro, realizando um sonho.”</p>
+            <p class="lead">
+              A Garage Medina está restaurando uma VW Saveiro quadrada azul. Aqui você acompanha
+              o andamento do projeto e o investimento registrado, etapa por etapa.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#historico">Ver o histórico em fotos</a>
+              <a class="btn btn-ghost" href="#investimento">Ver o investimento</a>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <img
+              src="img/bandida-01.webp"
+              alt="Idealização da Saveiro quadrada azul já restaurada: pintura azul brilhante, rodas de liga leve e carroceria alinhada"
+              width="1080" height="659" />
+            <figcaption>Idealização de como ela vai ficar — o sonho que guia o projeto. As fotos reais da restauração estão no histórico abaixo.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="facts" aria-label="Resumo do projeto">
+        <div class="fact">
+          <p class="rotulo">O carro</p>
+          <p class="valor">VW Saveiro quadrada<small>Azul, em restauração</small></p>
+        </div>
+        <div class="fact">
+          <p class="rotulo">Etapa atual</p>
+          <p class="valor">Funilaria e pintura<small>Em andamento</small></p>
+        </div>
+        <div class="fact">
+          <p class="rotulo">Onde</p>
+          <p class="valor">BengalaCar<small>Guarulhos/SP</small></p>
+        </div>
+        <div class="fact">
+          <p class="rotulo">Investido até aqui</p>
+          <p class="valor">R$ 8.000,00<span class="badge-pago">Pago</span><small>Funilaria e pintura</small></p>
+        </div>
+      </div>
+
+      <section class="bloco" id="projeto">
+        <h2><span class="num">01</span> O projeto</h2>
+        <div class="cols">
+          <div>
+            <p>
+              Este é o diário público da <strong>Saveiro quadrada azul da Garage Medina</strong> —
+              um projeto de restauração feito com calma, registrando cada etapa e cada gasto
+              pelo caminho.
+            </p>
+            <p>
+              A página faz parte do <strong>garagemedina.com.br</strong>, a Garagem dos quadradinhos,
+              dedicada aos VW de 1980 a 1995. Conforme o carro avança, novos capítulos e novos
+              investimentos entram aqui.
+            </p>
+          </div>
+          <blockquote class="frase-grande">
+            “Reformando um carro, realizando um sonho.”
+            <footer>GARAGE MEDINA</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="bloco" id="etapa">
+        <h2><span class="num">02</span> Etapa atual</h2>
+        <div class="etapa">
+          <div class="icone" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Funilaria e pintura</h3>
+            <p>O carro está na <strong>BengalaCar</strong>, em Guarulhos/SP, passando pela funilaria e pintura — a etapa que devolve forma e cor à carroceria.</p>
+          </div>
+          <div class="agora">● Agora</div>
+        </div>
+        <p class="nota">Quando esta etapa fechar, o resultado e o próximo capítulo do projeto aparecem nesta página.</p>
+      </section>
+
+      <section class="bloco" id="historico">
+        <h2><span class="num">03</span> Histórico em fotos</h2>
+        <p class="historico-intro">
+          O registro visual da restauração, <strong>sem maquiagem</strong>: da Bandida inteira,
+          passando pelo dia da batida, até a desmontagem para a funilaria e pintura na
+          <strong>BengalaCar, em Guarulhos/SP</strong>. Toque em uma foto para ampliar.
+        </p>
+
+        <div class="capitulo">
+          <div class="capitulo-cabeca">
+            <span class="cap-num">Capítulo 01</span>
+            <h3>A famosa Bandida</h3>
+            <p>Antes de ser projeto, ela era só a Bandida — inteira, azul e sem nenhuma intenção de virar restauração.</p>
+          </div>
+          <div class="grade-fotos">
+            <figure class="foto g5 alta">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 1: a Bandida, inteira">
+                <img src="img/bandida-02.webp" alt="Saveiro quadrada azul inteira, de frente, com a porta do motorista aberta em estrada de terra ao entardecer" width="1080" height="1444" loading="lazy" />
+                <span class="foto-num">01</span>
+              </button>
+              <figcaption><strong>A Bandida, inteira</strong><span>Frente alinhada, faróis no lugar e nenhum amassado à vista. Aproveita a foto: ela não dura muito neste capítulo.</span></figcaption>
+            </figure>
+            <figure class="foto g7">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 2: o teste de resistência">
+                <img src="img/bandida-03.webp" alt="Frente da Saveiro azul depois da batida, com capô levantado e torto, para-lama amassado e farol quebrado" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">02</span>
+              </button>
+              <figcaption><strong>O teste de resistência</strong><span>Ela estava com o Ale, voltando da academia junto com o primo Lucas. O resto, a foto conta melhor que qualquer legenda.</span></figcaption>
+            </figure>
+          </div>
+          <div class="historico-fim">
+            <strong>Ninguém se machucou — só a Bandida saiu torta</strong>
+            <p>E foi assim, meio sem querer, que começou a restauração — e os gastos. Que comecem os gastos!</p>
+          </div>
+        </div>
+
+        <div class="capitulo">
+          <div class="capitulo-cabeca">
+            <span class="cap-num">Capítulo 02</span>
+            <h3>Como ela chegou</h3>
+            <p>A frente machucada virou o ponto de partida — e o motivo de começar pela funilaria.</p>
+          </div>
+          <div class="grade-fotos">
+            <figure class="foto g7">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 3: a frente machucada">
+                <img src="img/bandida-04.webp" alt="Frente da Saveiro azul com capô amassado, para-lama danificado e farol quebrado" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">03</span>
+              </button>
+              <figcaption><strong>A frente machucada</strong><span>Capô, para-lama e farol atingidos. É daqui que a restauração parte.</span></figcaption>
+            </figure>
+            <figure class="foto g5">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 4: grade fora, frente aberta">
+                <img src="img/bandida-05.webp" alt="Saveiro azul de frente, sem a grade, com o radiador e a estrutura expostos" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">04</span>
+              </button>
+              <figcaption><strong>Grade fora, frente aberta</strong><span>Com a grade removida, dá para avaliar a estrutura por trás do estrago.</span></figcaption>
+            </figure>
+            <figure class="foto g12">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 5: por baixo do capô">
+                <img src="img/bandida-06.webp" alt="Capô aberto da Saveiro mostrando pontos de ferrugem na parte interna e o compartimento do motor" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">05</span>
+              </button>
+              <figcaption><strong>Por baixo do capô</strong><span>Pontos de ferrugem na parte interna do capô — mais um item para a funilaria resolver.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="capitulo">
+          <div class="capitulo-cabeca">
+            <span class="cap-num">Capítulo 03</span>
+            <h3>Por dentro, sem maquiagem</h3>
+            <p>Forros fora e assoalho exposto: o interior mostra o tamanho real do trabalho.</p>
+          </div>
+          <div class="grade-fotos">
+            <figure class="foto g5">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 6: assoalho do passageiro">
+                <img src="img/bandida-07.webp" alt="Assoalho do lado do passageiro exposto, com feltro levantado e ferrugem na chapa" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">06</span>
+              </button>
+              <figcaption><strong>Assoalho do passageiro</strong><span>Feltro levantado e chapa com ferrugem aparente, embaixo do painel.</span></figcaption>
+            </figure>
+            <figure class="foto g7">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 7: porta do passageiro sem forro">
+                <img src="img/bandida-08.webp" alt="Porta do passageiro sem forro, mostrando a estrutura interna e sinais de ferrugem" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">07</span>
+              </button>
+              <figcaption><strong>Porta do passageiro</strong><span>Sem forro, com a estrutura interna à mostra para inspeção.</span></figcaption>
+            </figure>
+            <figure class="foto g7">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 8: porta do motorista">
+                <img src="img/bandida-09.webp" alt="Porta do motorista sem forro, com manivela do vidro, pedais e assoalho exposto ao fundo" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">08</span>
+              </button>
+              <figcaption><strong>Porta do motorista</strong><span>O mesmo tratamento do outro lado: forro fora e chapa exposta.</span></figcaption>
+            </figure>
+            <figure class="foto g5">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 9: a cabine desmontada">
+                <img src="img/bandida-10.webp" alt="Cabine da Saveiro desmontada, com volante, painel e assoalho de chapa exposto" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">09</span>
+              </button>
+              <figcaption><strong>A cabine desmontada</strong><span>Painel e volante no lugar, assoalho todo exposto.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="capitulo">
+          <div class="capitulo-cabeca">
+            <span class="cap-num">Capítulo 04</span>
+            <h3>Desmontada na BengalaCar</h3>
+            <p>Frente toda aberta para a funilaria e pintura começarem de verdade.</p>
+          </div>
+          <div class="grade-fotos">
+            <figure class="foto g7">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 10: cofre do motor exposto">
+                <img src="img/bandida-11.webp" alt="Saveiro azul com a frente desmontada e o cofre do motor exposto, em frente à oficina" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">10</span>
+              </button>
+              <figcaption><strong>Cofre do motor exposto</strong><span>Sem capô, para-lamas e frente: a estrutura pronta para o trabalho de funilaria.</span></figcaption>
+            </figure>
+            <figure class="foto g5">
+              <button class="foto-btn" type="button" data-foto aria-label="Ampliar foto 11: em frente à BengalaCar">
+                <img src="img/bandida-12.webp" alt="Saveiro azul desmontada na rua, em frente à fachada da BengalaCar, com macaco de oficina ao lado" width="1080" height="1080" loading="lazy" />
+                <span class="foto-num">11</span>
+              </button>
+              <figcaption><strong>Em frente à BengalaCar</strong><span>A Saveiro desmontada na porta da oficina, em Guarulhos/SP.</span></figcaption>
+            </figure>
+          </div>
+          <aside class="agradecimento" aria-label="Agradecimento ao tio Lando e ao primo Tiago">
+            <div>
+              <h4>Motor e câmbio fora, <span>com força da família</span></h4>
+              <p>Eu, meu tio Lando e meu primo Tiago retiramos o motor e o câmbio da Saveiro. Agradecimento demais aos dois pela força e por botarem a mão na massa junto comigo nessa etapa do projeto.</p>
+            </div>
+            <ul class="agradecimento-nomes" aria-label="Quem retirou o motor e o câmbio">
+              <li>Irton</li>
+              <li>Tio Lando</li>
+              <li>Primo Tiago</li>
+            </ul>
+          </aside>
+          <div class="historico-fim">
+            <strong>Próximo capítulo: funilaria e pintura</strong>
+            <p>É a etapa em andamento na BengalaCar — R$ 8.000,00 já pagos. Conforme o carro avança, novas fotos entram neste histórico.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco" id="investimento">
+        <h2><span class="num">04</span> Investimento registrado</h2>
+        <div class="invest">
+          <div class="invest-topo">
+            <div>
+              <p class="rotulo-total">Total registrado até aqui</p>
+              <p class="total">R$ <span id="contador">8.000</span><span class="centavos">,00</span></p>
+            </div>
+            <span class="badge-pago" style="font-size:.95rem; padding:5px 14px;">Tudo pago até aqui</span>
+          </div>
+
+          <div class="linha-gasto">
+            <div class="nome">Funilaria e pintura<small>BengalaCar · Guarulhos/SP</small></div>
+            <div class="preco">R$ 8.000,00 <span class="badge-pago">Pago</span></div>
+          </div>
+          <div class="barra" role="img" aria-label="Funilaria e pintura representa 100% do investimento registrado até aqui">
+            <div class="preenchimento" id="barra-preenchimento"></div>
+          </div>
+          <p class="barra-legenda">Funilaria e pintura é, por enquanto, 100% do investimento registrado no projeto.</p>
+        </div>
+      </section>
+
+      <section class="bloco" id="acompanhe" style="padding-bottom: 10px;">
+        <div class="acompanhe">
+          <div>
+            <h2>Acompanhe a evolução</h2>
+            <p>
+              Os registros do dia a dia da restauração saem no Instagram da Garage Medina.
+              E no garagemedina.com.br você encontra a Garagem dos quadradinhos, com mais VW
+              de 1980 a 1995.
+            </p>
+          </div>
+          <div class="links">
+            <a class="link-card" href="https://www.instagram.com/p/Dg6gMP0DmJR/" target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>@garagemedina<small>Ver o registro da restauração no Instagram</small></span>
+              <span class="seta" aria-hidden="true">↗</span>
+            </a>
+            <a class="link-card" href="https://garagemedina.com.br/" target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/>
+              </svg>
+              <span>garagemedina.com.br<small>Garagem dos quadradinhos — VW 1980 a 1995</small></span>
+              <span class="seta" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="rodape">
+        <span><strong>Garage Medina</strong> — Saveiro quadrada azul, em restauração.</span>
+        <span>Parte do <a href="https://garagemedina.com.br/" target="_blank" rel="noopener">garagemedina.com.br</a></span>
+      </footer>
+    </main>
+
+    <dialog id="lightbox" aria-label="Foto ampliada do histórico">
+      <div class="lb-caixa">
+        <img id="lb-img" alt="" />
+        <span class="lb-contador" id="lb-contador"></span>
+        <button class="lb-btn lb-fechar" id="lb-fechar" type="button" aria-label="Fechar foto ampliada">×</button>
+        <button class="lb-btn lb-anterior" id="lb-anterior" type="button" aria-label="Foto anterior">‹</button>
+        <button class="lb-btn lb-proxima" id="lb-proxima" type="button" aria-label="Próxima foto">›</button>
+        <div class="lb-legenda"><strong id="lb-titulo"></strong><span id="lb-texto"></span></div>
+      </div>
+    </dialog>
+
+    <script>
+      (function () {
+        var reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var barra = document.getElementById("barra-preenchimento");
+        var contador = document.getElementById("contador");
+        var alvo = 8000;
+        var animado = false;
+
+        function formatar(n) {
+          return n.toLocaleString("pt-BR", { maximumFractionDigits: 0 });
+        }
+
+        function animar() {
+          if (animado) return;
+          animado = true;
+          barra.style.width = "100%";
+          if (reduzMovimento) { contador.textContent = formatar(alvo); return; }
+          var inicio = null, duracao = 1100;
+          function passo(ts) {
+            if (!inicio) inicio = ts;
+            var p = Math.min((ts - inicio) / duracao, 1);
+            var suavizado = 1 - Math.pow(1 - p, 3);
+            contador.textContent = formatar(Math.round(alvo * suavizado));
+            if (p < 1) requestAnimationFrame(passo);
+          }
+          requestAnimationFrame(passo);
+        }
+
+        if ("IntersectionObserver" in window) {
+          var obs = new IntersectionObserver(function (entradas) {
+            entradas.forEach(function (e) {
+              if (e.isIntersecting) { animar(); obs.disconnect(); }
+            });
+          }, { threshold: 0.35 });
+          obs.observe(document.getElementById("investimento"));
+        } else {
+          animar();
+        }
+
+        /* Lightbox do histórico */
+        var botoes = Array.prototype.slice.call(document.querySelectorAll("[data-foto]"));
+        var dialogo = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lb-img");
+        var lbTitulo = document.getElementById("lb-titulo");
+        var lbTexto = document.getElementById("lb-texto");
+        var lbContador = document.getElementById("lb-contador");
+        var atual = 0;
+
+        function mostrar(i) {
+          atual = (i + botoes.length) % botoes.length;
+          var fig = botoes[atual].closest("figure");
+          var img = fig.querySelector("img");
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbTitulo.textContent = fig.querySelector("figcaption strong").textContent;
+          lbTexto.textContent = fig.querySelector("figcaption span").textContent;
+          lbContador.textContent = (atual + 1) + " / " + botoes.length;
+        }
+        botoes.forEach(function (btn, i) {
+          btn.addEventListener("click", function () {
+            mostrar(i);
+            if (typeof dialogo.showModal === "function") dialogo.showModal();
+          });
+        });
+        document.getElementById("lb-fechar").addEventListener("click", function () { dialogo.close(); });
+        document.getElementById("lb-anterior").addEventListener("click", function () { mostrar(atual - 1); });
+        document.getElementById("lb-proxima").addEventListener("click", function () { mostrar(atual + 1); });
+        dialogo.addEventListener("click", function (e) { if (e.target === dialogo) dialogo.close(); });
+        dialogo.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowLeft") mostrar(atual - 1);
+          if (e.key === "ArrowRight") mostrar(atual + 1);
+        });
+      })();
+    </script>
+  </body>
+</html>
