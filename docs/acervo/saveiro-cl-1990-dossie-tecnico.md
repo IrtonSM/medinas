@@ -141,3 +141,16 @@ O proprietário informou duas marcações associadas ao motor. Por segurança e 
 3. Registrar distribuidor, módulo/bobina e configuração dos cabos.
 4. Localizar manual de oficina/boletim VW específico da Saveiro CL CHT 1990.
 5. Não aplicar os valores gerais da apostila Ford como regulagem final sem cruzamento com documentação VW da aplicação UZ.
+
+## 10. Potência informada em documento CSV
+
+O proprietário esclareceu que a referência de **76 cv** consta no **CSV (Certificado de Segurança Veicular)**, e não no CRLV.
+
+Registro editorial:
+- Potência declarada no CSV: **76 cv** (informação fornecida pelo proprietário; documento não foi inspecionado nesta pesquisa).
+- Potência líquida de referência na apostila Ford CHT 1.6 gasolina: **73,7 cv**.
+- Potência indicada no catálogo Motorservice para aplicação Saveiro CL CHT UZ: **78 cv**.
+
+Esses números devem permanecer em campos distintos. O valor de 76 cv é transcrição relatada de documento CSV e não deve ser apresentado como potência original homologada pela Volkswagen sem conferência do documento e da base de homologação correspondente.
+
+**Próxima ação documental:** quando disponível, conferir no CSV o campo exato, unidade, observações e eventual referência a alteração/modificação. Não publicar identificadores pessoais ou números completos do veículo/motor no repositório público.
