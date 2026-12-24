@@ -1,0 +1,97 @@
+name: Security Analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "23 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+  pull-requests: read
+
+jobs:
+  codeql:
+    name: CodeQL - JavaScript/TypeScript
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          build-mode: none
+          queries: security-extended
+
+      - name: Analyze source code
+        uses: github/codeql-action/analyze@v3
+        with:
+          category: "/language:javascript-typescript"
+
+  php-sast:
+    name: Semgrep - PHP SAST
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install and run Semgrep PHP rules
+        run: |
+          pipx run --spec semgrep semgrep scan \
+            --config p/php \
+            --error \
+            --metrics=off \
+            saveiro/
+
+  dependency-review:
+    name: Dependency Review
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Detect dependency lockfiles
+        id: manifests
+        shell: bash
+        run: |
+          if find . -type f \( \
+            -name 'package-lock.json' -o \
+            -name 'npm-shrinkwrap.json' -o \
+            -name 'yarn.lock' -o \
+            -name 'pnpm-lock.yaml' -o \
+            -name 'composer.lock' -o \
+            -name 'Gemfile.lock' -o \
+            -name 'Cargo.lock' -o \
+            -name 'poetry.lock' -o \
+            -name 'Pipfile.lock' \
+          \) -not -path './.git/*' -print -quit | grep -q .; then
+            echo "has_lockfile=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_lockfile=false" >> "$GITHUB_OUTPUT"
+            echo "No dependency lockfiles found; dependency review is not applicable yet."
+          fi
+
+      - name: Review dependency changes
+        if: steps.manifests.outputs.has_lockfile == 'true'
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
