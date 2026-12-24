@@ -7,7 +7,7 @@
   var saveiroHost = "saveiro.garagemedina.com.br";
 
   function stagingUrl(url) {
-    if (!/^https?:\\/\\//i.test(url)) return url;
+    if (!/^https?:\/\//i.test(url)) return url;
     try {
       var parsed = new URL(url, location.href);
       if (parsed.hostname === rootHost) {
