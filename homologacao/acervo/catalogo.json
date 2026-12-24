@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "library": "Biblioteca Técnica GM84",
+  "updated_at": "2026-12-24",
+  "storage_root": "arquivos/",
+  "vehicles": [
+    {
+      "id": "gol",
+      "name": "Volkswagen Gol",
+      "priority": 1,
+      "generations": [
+        "BX",
+        "G1"
+      ],
+      "years": "1980–1996"
+    },
+    {
+      "id": "voyage",
+      "name": "Volkswagen Voyage",
+      "priority": 2,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1995"
+    },
+    {
+      "id": "parati",
+      "name": "Volkswagen Parati",
+      "priority": 3,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1995"
+    },
+    {
+      "id": "saveiro",
+      "name": "Volkswagen Saveiro",
+      "priority": 4,
+      "generations": [
+        "G1"
+      ],
+      "years": "1982–1997"
+    },
+    {
+      "id": "santana",
+      "name": "Volkswagen Santana / Quantum",
+      "priority": 5,
+      "generations": [
+        "G1",
+        "G2"
+      ],
+      "years": "1984–2006"
+    },
+    {
+      "id": "kombi",
+      "name": "Volkswagen Kombi",
+      "priority": 6,
+      "generations": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "years": "a catalogar por geração"
+    }
+  ],
+  "categories": [
+    {
+      "id": "proprietario",
+      "code": "DOC-01",
+      "name": "Manuais do proprietário",
+      "description": "Operação, instrumentos, recomendações e manutenção periódica."
+    },
+    {
+      "id": "oficina",
+      "code": "DOC-02",
+      "name": "Manuais de oficina",
+      "description": "Diagnóstico, desmontagem, montagem, torque e regulagens."
+    },
+    {
+      "id": "eletrica",
+      "code": "DOC-03",
+      "name": "Diagramas elétricos",
+      "description": "Esquemas por ano, versão, motorização e equipamentos."
+    },
+    {
+      "id": "pecas",
+      "code": "DOC-04",
+      "name": "Catálogos de peças",
+      "description": "Códigos, vistas explodidas e aplicações por chassi/versão."
+    },
+    {
+      "id": "motores",
+      "code": "DOC-05",
+      "name": "Motores e alimentação",
+      "description": "AP, CHT, boxer e demais famílias, com códigos e sistemas."
+    },
+    {
+      "id": "suspensao-freios",
+      "code": "DOC-06",
+      "name": "Suspensão e freios",
+      "description": "Componentes, especificações, manutenção e procedimentos."
+    },
+    {
+      "id": "carroceria",
+      "code": "DOC-07",
+      "name": "Carroceria e acabamento",
+      "description": "Estrutura, medidas, montagem, tapeçaria e acabamentos."
+    },
+    {
+      "id": "cores",
+      "code": "DOC-08",
+      "name": "Cores e códigos de pintura",
+      "description": "Códigos, nomes, anos, aplicações e evidências."
+    },
+    {
+      "id": "boletins",
+      "code": "DOC-09",
+      "name": "Boletins técnicos",
+      "description": "Atualizações e comunicados técnicos com origem identificada."
+    },
+    {
+      "id": "gm84",
+      "code": "DOC-10",
+      "name": "Guias técnicos GM84",
+      "description": "Conteúdo original produzido e revisado pela Garage Medina."
+    }
+  ],
+  "documents": [],
+  "statuses": [
+    "publicado",
+    "em_validacao",
+    "aguardando_autorizacao",
+    "em_pesquisa"
+  ]
+}
